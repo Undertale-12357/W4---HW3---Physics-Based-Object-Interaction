@@ -1,0 +1,16 @@
+# --- IDE and Cache Files ---
+# Visual Studio temporary cache and solution files
+.vs/
+
+# Unity generated folders (crucial to ignore)
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/UserSettings/
+
+# Unity/IDE files
+*.csproj
+*.sln
+*.userprefs
